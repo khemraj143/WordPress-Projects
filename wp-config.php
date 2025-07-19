@@ -21,16 +21,16 @@
 
 // ** Database settings - You can get this info from your web host ** //
 /** The name of the database for WordPress */
-define( 'DB_NAME', 'icei_38523038_local' );
+define( 'DB_NAME', 'local' );
 
 /** Database username */
-define( 'DB_USER', 'icei_38523038' );
+define( 'DB_USER', 'root' );
 
 /** Database password */
-define( 'DB_PASSWORD', 'PAiKLe7DSH2l' );
+define( 'DB_PASSWORD', 'root' );
 
 /** Database hostname */
-define( 'DB_HOST', 'sql304.iceiy.com' );
+define( 'DB_HOST', 'localhost' );
 
 /** Database charset to use in creating database tables. */
 define( 'DB_CHARSET', 'utf8' );
@@ -49,15 +49,15 @@ define( 'DB_COLLATE', '' );
  *
  * @since 2.6.0
  */
-define( 'AUTH_KEY',          'j+2kyGn=8u2;&ee26hMDM{8^V=Im@pmvsdK[&~},rV^AZHcK,Tb^0=BpxtJSQ|qh' );
-define( 'SECURE_AUTH_KEY',   'eO@F2Zh d!<M?1d:VW(hzdw&R|sOCcrr4opU2VL8D]J;A)XI_0rNE^joh0{>g=Y=' );
-define( 'LOGGED_IN_KEY',     '^`a?7w44>#}=1v>#4!)+2pK=}w0Sf+ahl.*6b!GA4w`}xrf2y7JvG%KB#-H79k#v' );
-define( 'NONCE_KEY',         'n{q0OgV0!AMOWH?GA!PPYl.1Mi_ dky@y>jco4f13o0W $/MM7rKi7`i<9u$RdL-' );
-define( 'AUTH_SALT',         'e;qjGyF{|+SWi3kp(*<tv|?T[0EVai~6E~Ao~=VCJE~[;4G? 0}I&m6]7L bthX_' );
-define( 'SECURE_AUTH_SALT',  '$m$N6km/>X=-?1Y%8yd8hc5r$UIw(~-F.<}]JnmiFNUD#bQst&(E/(Q[/-q33EbX' );
-define( 'LOGGED_IN_SALT',    'F<r)[%n  Sr|GV5#y `wn:4b#0N%C^<UQZl;V}j=:92?}<Z@JFVrosI<b#!r^a^[' );
-define( 'NONCE_SALT',        'dxI.Ws=sw =#blaXJ8brd:H6>vGlw6,EPcQ~7F].YR,mDy| 0rE1b7j>)9D%@kDn' );
-define( 'WP_CACHE_KEY_SALT', 'nv:z@>Q_t7oiwASPxnUVa%01f7[SvY9Oz=&^Rf}mmx}CZC>,89<(}&s;}(1-)Z >' );
+define( 'AUTH_KEY',          '2~==%14Noj)Z~+=+-xAk]dma*,QFCN@).Yd](&_xlOnv r^lZK_ir@81^=/3z+y.' );
+define( 'SECURE_AUTH_KEY',   'm/Xd|xyeM7l`5h_$MZG}|OCTJD=_d[m6E?gB=8toge%;@h/%ha&((czubBq7$XV@' );
+define( 'LOGGED_IN_KEY',     '#-Dwu^)T#gF(Mi_ou&zQ)x(Z/8|xI;M oy)7+lk;9k+YE~WD|C)}=oQ#G8IB,s`m' );
+define( 'NONCE_KEY',         'Va~U8O<@fj.@x^!vx)iKhD 7*i9ac58tJ:,HCZ-hIFHG:H~N0y=#r!MF{B{dp)Pd' );
+define( 'AUTH_SALT',         'P{#2z7`^iBejCr2yx]t0Mi%f9R<.=qkCN*R/>SCZ,ys(HD.t_.(?VbCr+1LPWu/)' );
+define( 'SECURE_AUTH_SALT',  'A5Z& py(.w]/HROh9s!dc:gKylW}td89AF6Ym!guG: T;{*Y<M9W}2|6i$Z$3`vI' );
+define( 'LOGGED_IN_SALT',    '2*RF<8B^`m!cmRW0NC4ntpAg@&x&r$,2-b90Ko:xuV/aX%FTt|Bw`;?eQy`0s&+6' );
+define( 'NONCE_SALT',        '4$<.&dvr~r+9ZE<<`%t9(AKt(e;3mdjIvg-~V|c@wT4mulw;L.1`S0]T.!,7V|Nu' );
+define( 'WP_CACHE_KEY_SALT', 'jmc|/]?W`~o_uSw`D8~1sm#Zb&tU9x $)X0r$^q#rO.6eygvljfbzCQ;._[]ZW)C' );
 
 
 /**#@-*/
@@ -98,9 +98,6 @@ define( 'WP_ENVIRONMENT_TYPE', 'local' );
 if ( ! defined( 'ABSPATH' ) ) {
 	define( 'ABSPATH', __DIR__ . '/' );
 }
-
-define('JWT_AUTH_SECRET_KEY', 'cool-kids-auth');
-define('JWT_AUTH_CORS_ENABLE', true);
 
 /** Sets up WordPress vars and included files. */
 require_once ABSPATH . 'wp-settings.php';
