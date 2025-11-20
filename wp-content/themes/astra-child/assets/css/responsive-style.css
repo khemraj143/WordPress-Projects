@@ -1,0 +1,62 @@
+/* Media Query CSS */
+@media (max-width: 1200px) {
+    .section{ padding: 50px 20px; }
+    .container{ width: calc(100% - 40px); }
+    .service .card { flex: 0 0 30%; }
+    .experience .experience-flex-wrap > img { flex: 0 0 40%; max-width: 45%; height: 115%; }
+    .experience .experience-flex-wrap .exp-content { flex: 0 0 52%; }
+    .process .process-flex { flex: 0 0 50%; }
+    .process > img { margin-left: -45vw; margin-bottom: 50px; margin-top: 10%; }
+    .process .step3 { left: 72%; top: 32%; }
+    .testimonial .tm-slider .testimonial-slider .slick-prev { left: 85%; }
+}
+
+@media (max-width: 768px) {
+    .container{ width: calc(100% - 30px); }
+    .hero .hero-flex-wrap { flex-direction: column; text-align: center; }
+    .hero .hero-content, .hero-image { max-width: 100%; }
+    .hero .hero-content h1 { font-size: 2rem; }
+    .hero .logo-slider { gap: 20px; }
+    .service .card { flex: 0 0 48%; }
+    .experience .experience-flex-wrap > img { flex: 0 0 50%; max-width: 50%; height: 110%; }
+    .experience .experience-flex-wrap .exp-content { flex: 0 0 47%; }
+    .experience .experience-flex-wrap .exp-content > ul li { flex: 0 0 100%; }
+    .process .process-flex { flex: 0 0 100%; }
+    .process > img { margin-left: -90vw; margin-bottom: 50px; margin-top: 50%; }
+    .process .step1 { left: 15%; top: 85%; width: 32%; }
+    .process .step2 { left: 50%; top: 75%; width: 32%; }
+    .process .step3 { left: 65%; top: 40%; width: 32%; }
+    .testimonial .tm-slider h2 { width: 85%; }
+    .testimonial .tm-slider .testimonial-slider .testimonial-item { min-height: fit-content; }
+    .discuss { padding-bottom: 70px; }
+}
+
+@media (max-width: 500px) {
+    .container{ width: calc(100% - 10px); }
+    .section{ padding: 40px 10px;}
+    .service .card { flex: 0 0 100%; }
+    .experience .experience-flex-wrap > img { flex: 0 0 100%; max-width: 100%; height: 100%; }
+    .experience .experience-flex-wrap .exp-content {
+        flex: 0 0 100%;
+        z-index: 10;
+        background: #000000c7;
+        padding: 20px;
+    }
+    .experience .experience-flex-wrap .exp-content, .experience .experience-flex-wrap .exp-content > h2 { color: #FFF; }
+    .common-card .cc-flex { align-items: normal; flex-direction: column; gap: 30px; }
+    .common-card .cc-flex .cc-flex-card { flex: 0 0 100%; }
+    .common-card .cc-flex .cc-flex-card { flex: 0 0 100%; padding: 30px 0; }
+    .process > img { margin-left: -85vw; margin-top: 80%; }
+    .process > img { margin-left: -85vw; margin-bottom: 50px; margin-top: 120%; }
+    .process .step1 { left: -4%; top: 85%; width: 50%; }
+    .process .step2 { left: 14%; top: 65%; width: 50%; }
+    .process .step3 { left: 52%; top: 48%; width: 50%; }
+    .testimonial .tm-slider h2 { width: 100%; }
+    .testimonial .tm-slider .testimonial-slider .slick-arrow { top: -20%; }
+    .testimonial .tm-slider .testimonial-slider .slick-prev { left: 70%; }
+    .testimonial .tm-slider .testimonial-slider .slick-next { right: 8%; }
+    .discuss { padding-bottom: 50px; }
+    .blogs .blog-flex .blog-full { max-height: 100%; flex-direction: column; }
+    .blogs .blog-flex .blog-grid { flex-direction: column; gap: 25px; }
+    .experience { margin-top: 0px; }
+}
