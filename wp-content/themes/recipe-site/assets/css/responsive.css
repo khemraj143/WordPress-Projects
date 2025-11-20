@@ -1,0 +1,224 @@
+/* Responsive media query for Laptop */
+@media only screen and (max-width: 1200px) {
+    .container{
+        width: 100%;
+    }
+}
+
+/* Responsive media query for Tablet */
+@media only screen and (max-width: 1024px) {
+    .container{
+        width: 100%;
+    }
+    .recipe-data .rp-rows .rp-editor .posts-meta {
+        padding: 10px;
+    }
+}
+
+@media only screen and (max-width: 992px) {
+    .container{
+        width: 100%;
+    }
+    .recipe-data .rp-rows .rp-editor .posts-meta {
+        padding: 10px;
+    }
+}
+
+/* Responsive media query for Tablet/Mobile */
+@media only screen and (max-width: 768px) {
+    .container{
+        width: 100%;
+    }
+    .nav-menu .site-menu .lg-device{
+        display: none;
+    }
+    .nav-menu .site-menu .sm-device{
+        display: block;
+    }
+    /* Hamburger icon CSS */
+    .nav-menu .site-menu .hamburger {
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        margin: 0;
+    }
+    .nav-menu .site-menu .hamburger .menu {
+        background-color: #7a6cf9;
+        border: none;
+        cursor: pointer;
+        display: flex;
+        padding: 5px;
+        width: 60px;
+        border-radius: 50%;
+    }
+    .nav-menu .site-menu .menu-main-menu-container, .nav-menu .site-menu .menu-admin-menu-container{
+        width: 100%;
+    }
+    .nav-menu .site-menu .hamburger .menu .line {
+        fill: none;
+        stroke: #FFF;
+        stroke-width: 6;
+        transition: stroke-dasharray 600ms cubic-bezier(0.4, 0, 0.2, 1),
+        stroke-dashoffset 600ms cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .nav-menu .site-menu .hamburger .menu .line1 {
+        stroke-dasharray: 60 207;
+        stroke-width: 6;
+    }
+    .nav-menu .site-menu .hamburger .menu .line2 {
+        stroke-dasharray: 60 60;
+        stroke-width: 6;
+    }
+    .nav-menu .site-menu .hamburger .menu .line3 {
+        stroke-dasharray: 60 207;
+        stroke-width: 6;
+    }
+    .nav-menu .site-menu.opened .hamburger .menu .line1 {
+        stroke-dasharray: 90 207;
+        stroke-dashoffset: -134;
+        stroke-width: 6;
+    }
+    .nav-menu .site-menu.opened .hamburger .menu .line2 {
+        stroke-dasharray: 1 60;
+        stroke-dashoffset: -30;
+        stroke-width: 6;
+    }
+    .nav-menu .site-menu.opened .hamburger .menu .line3 {
+        stroke-dasharray: 90 207;
+        stroke-dashoffset: -134; 
+        stroke-width: 6;
+    }
+    .nav-menu .site-menu .menu-items ul li a{
+        color: #000;
+    }
+    .nav-menu .site-menu.opened .lg-device {
+        position: absolute;
+        display: flex;
+        background-color: #f79c3e;
+        right: 0;
+        margin-top: 5px;
+        width: 100%;
+        border-radius: 10px 0 10px 0;
+        z-index: 99;
+    }
+    .nav-menu .site-menu.opened .lg-device ul {
+        display: block;
+        padding: 0 10px;
+    }
+    .nav-menu .site-menu.opened .lg-device ul li a{
+        display: block;
+        width: 100%;
+        padding: 10px 20px;
+    }
+    footer .fr-flex{
+        flex-direction: column;
+        gap: 50px;
+        justify-content: center;
+        padding-bottom: 50px;
+    }
+    .fr-flex .col-social, .fr-flex .col-info, .fr-flex .col-menu{
+        flex: 0 0 100%;
+        width: 100%;
+    }
+    .fr-flex .col-menu{
+        text-align: center;
+    }
+    .recipe-posts .rp-rows{
+        flex-direction: column;
+    }
+    .recipe-posts .rp-rows .rp-sm-12{
+        flex: 0 0 100%;
+        width: 100%;
+    }
+    .recipe-posts .rp-rows .show-post {
+        gap: 30px;
+    }
+    .recipe-posts .rp-rows .show-post .article {
+        flex-direction: column;
+        gap: 0;
+    }
+    .recipe-posts .rp-rows .show-post .article .post-img img {
+        width: 100%;
+    }
+    .recipe-posts .rp-rows .show-post .article .post-action{
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: flex-end;
+    }
+    .recipe-posts .rp-rows .show-post .article .post-action a .dashicons {
+        font-size: 25px;
+    }
+    .recipe-posts .rp-rows .show-post .article .post-action a.view .dashicons{
+        color: #985b2c
+    }
+    .recipe-posts .rp-rows .show-post .article .post-action a.edit .dashicons{
+        color: #057067
+    }
+    .recipe-posts .rp-rows .show-post .article .post-action a.delete .dashicons{
+        color: #ee0808
+    }
+    .recipe-data .rp-rows .rp-editor {
+        flex-direction: column;
+    }
+    .recipe-data .rp-rows .rp-editor .post-editor,
+    .recipe-data .rp-rows .rp-editor .posts-meta {
+        flex: 0 0 100%;
+        width: 100%;
+    }
+    .recipe-data .rp-rows .rp-editor .posts-meta {
+        margin-top: 30px;
+        padding: 10px;
+    }
+    .recipe-data .rp-rows .rp-editor .posts-meta .post-term input {
+        border: 1px solid #7a7a7a;
+    }
+    .fr-flex .col-info .social-col {
+        justify-content: center;
+    }
+    .homepage .recipe-list .recipe-items{
+        flex-direction: column;
+        gap: 30px;
+    }
+    .page .article{
+        flex-direction: column;
+        justify-content: center;
+        gap: 20px;
+    }
+    .page .article .article-content, .page .article .article-image{
+        width: 100%;
+    }
+    .page .article .article-image img{
+        width: 100%;
+    }
+    .homepage .home{
+        flex-direction: column-reverse;
+    }
+    .homepage .home .sidebar{
+        width: 100%;
+    }
+    .homepage .home .recipe-list{
+        width: 100%;
+    }
+}
+
+/* Responsive media query for Mobile */
+@media only screen and (max-width: 480px) {
+    .full-width{
+        padding: 0 15px;
+    }
+    .container{
+        width: 100%;
+    }
+    .fr-flex .footer-logo img {
+        width: 140px;
+        height: auto;
+    }
+    .fr-flex .col-info p {
+        line-height: 22px;
+    }
+    .fr-flex .col-info .social-col {
+        justify-content: center;
+    }
+}

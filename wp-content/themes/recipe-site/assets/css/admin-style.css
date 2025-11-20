@@ -1,0 +1,288 @@
+/*Admin panel CSS*/
+form{
+    width: 100%;
+}
+.container > .rp-rows{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 50px 0;
+    gap: 10px;
+}
+.recipe-posts .rp-rows .rp-col-4, .recipe-taxonomy .rp-rows .rp-col-4{
+    flex: 0 0 20%;
+    width: 20%;
+    background-color: rgb(175, 156, 192);
+    display: flex;
+    justify-content: center;
+    height: fit-content;
+}
+.recipe-posts .rp-rows .rp-col-8, .recipe-taxonomy .rp-rows .rp-col-8 {
+    flex: 0 0 80%;
+    width: 80%;
+    background-color: rgb(234, 216, 252);
+    padding: 10px;
+}
+.recipe-posts .rp-rows .links, .recipe-taxonomy .rp-rows .links{
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.recipe-posts .rp-rows .links li a, .recipe-taxonomy .rp-rows .links li a{
+    display: block;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 700;
+    color: #6a6a6a;
+    padding: 5px 10px;
+    border: 1px solid transparent;
+}
+.recipe-posts .rp-rows .links li a[link], .recipe-taxonomy .rp-rows .links li a[link]{
+    color: #a72b16;
+}
+.recipe-posts .rp-rows .links li a:hover, .recipe-taxonomy .rp-rows .links li a:hover{
+    color: #fff;
+    border-radius: 5px;
+    border: 1px solid #FFF;
+}
+.recipe-posts .rp-rows .show-post {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.recipe-taxonomy .rp-rows .show-post{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    padding: 10px;
+}
+.recipe-taxonomy .rp-rows .show-post .term-box {
+    flex: 0 0 auto;
+    box-shadow: 0 0 5px #000;
+    border-radius: 10px;
+    padding: 0 15px 15px 15px;
+    background: #FFF;
+}
+.recipe-taxonomy .rp-rows .show-post .term-box h2{
+    font-size: 20px;
+    font-weight: 500;
+}
+.recipe-taxonomy .rp-rows .show-post .term-box p{
+    font-size: 16px;
+    font-weight: 500;
+    margin: 0;
+}
+.recipe-posts .rp-rows .show-post .article{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    border-bottom: 1px solid #fff;
+    padding-bottom: 5px;
+}
+.recipe-posts .rp-rows .show-post .article:last-child{
+    border-bottom: none;
+    padding-bottom: 0;
+}
+.recipe-posts .rp-rows .show-post .article .post-img img{
+    width: 200px;
+    height: auto;
+}
+.recipe-posts .rp-rows .show-post .article .post-cotent{
+    display: block;
+}
+.recipe-posts .rp-rows .show-post .article .post-action a {
+    display: block;
+    text-decoration: none;
+    padding: 5px 10px;
+}
+.recipe-posts .rp-rows .show-post .article .post-action a .dashicons{
+    color: #FFF;
+    font-size: 22px;
+}
+.recipe-posts .rp-rows .show-post .article .post-action a.view:hover .dashicons{
+    color: #985b2c
+}
+.recipe-posts .rp-rows .show-post .article .post-action a.edit:hover .dashicons{
+    color: #057067
+}
+.recipe-posts .rp-rows .show-post .article .post-action a.delete:hover .dashicons{
+    color: #ee0808
+}
+h2{
+    font-size: 25px;
+    font-weight: 600;
+    color: rgb(28, 31, 37);
+}
+p{
+    font-size: 18px;
+    font-weight: 500;
+    color: #6a6a6a;
+}
+.recipe-posts .rp-rows .blank-post, .recipe-taxonomy .rp-rows .blank-post {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.recipe-posts .rp-rows .blank-post p, .recipe-taxonomy .rp-rows .blank-post p{
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    background-color: red;
+    color: #FFF;
+    padding: 15px 20px;
+    border-radius: 5px;
+}
+.recipe-data .rp-rows .rp-editor{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+.recipe-data .rp-rows .rp-editor .post-editor{
+    flex: 0 0 75%;
+    width: 75%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.recipe-data .rp-rows .rp-editor .posts-meta {
+    flex: 0 0 25%;
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 10px 25px;
+    position: relative;
+    background-image: linear-gradient(to bottom, #FFF, #2e7385);
+    border-radius: 10px;
+}
+.recipe-data .rp-rows .rp-editor .posts-meta .featured-img{
+    position: relative;
+}
+.recipe-data .rp-rows .rp-editor .posts-meta a.replace-img {
+    position: absolute;
+    top: 40%;
+    left: 0%;
+    z-index: 2;
+    background-color: #FFF;
+    text-align: center;
+}
+.recipe-data .rp-rows .rp-editor .post-editor .editor-title input:focus-visible,
+.recipe-data .rp-rows .rp-editor .post-editor .editor-slug input:focus-visible,
+.recipe-data .rp-rows .rp-editor .posts-meta .post-term input:focus-visible,
+.recipe-data .rp-rows .rp-editor .post-editor .editor-ingredients input:focus-visible{
+    outline: none;
+}
+.recipe-data .rp-rows .rp-editor .post-editor .editor-title input {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    border: 1px solid transparent;
+    border-bottom: 1px solid #985b2c;
+}
+.recipe-data .rp-rows .rp-editor .post-editor .editor-slug label,
+.recipe-data .rp-rows .rp-editor .posts-meta .post-term label,
+.recipe-data .rp-rows .rp-editor .post-editor .editor-ingredients label{
+    font-size: 14px;
+    font-weight: 400;
+    color: #6a6a6a;
+}
+.recipe-data .rp-rows .rp-editor .post-editor .editor-slug input,
+.recipe-data .rp-rows .rp-editor .post-editor .editor-ingredients input{
+    font-size: 16px;
+    font-weight: 400;
+    border: 1px solid transparent;
+    border-bottom: 1px solid #7a7a7a;
+}
+.recipe-data .rp-rows .rp-editor .post-editor .editor-ingredients input{
+    width: 100%;
+    padding: 10px;
+}
+.recipe-data .rp-rows .rp-editor .posts-meta .ft-image {
+    text-decoration: none;
+    width: 100%;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 5px;
+    border: 1px solid #6a6a6a;
+    cursor: pointer;
+}
+.recipe-data .rp-rows .rp-editor .posts-meta .sub-btn {
+    margin: 25px;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 5px;
+    background-color: #11049e;
+    border: 1px solid #11049e;
+    color: #FFF;
+    padding: 10px;
+    cursor: pointer;
+}
+.recipe-data .rp-rows .rp-editor .posts-meta .post-term input{
+    width: 100%;
+    margin-top: 10px;
+    padding: 10px;
+    font-size: 15px;
+    font-weight: 500;
+}
+.recipe-data .rp-rows .rp-editor .posts-meta .post-term .recipe-terms{
+    padding-bottom: 10px;
+}
+.recipe-data .rp-rows .rp-editor .posts-meta .post-term .recipe-terms > p{
+    font-size: 16px;
+    font-weight: 500;
+    color: #FFF;
+}
+.recipe-data .rp-rows .rp-editor .posts-meta .post-term .recipe-terms .term-links{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.recipe-data .rp-rows .rp-editor .posts-meta .post-term .recipe-terms .term-links > a {
+    flex: 0 0 auto;
+    padding: 5px;
+    border: 1px solid blue;
+    border-radius: 5px;
+    text-decoration: none;
+    color: #000;
+    font-size: 14px;
+    font-weight: 600;
+}
+.recipe-data .rp-rows .rp-editor .posts-meta .post-term .recipe-terms .term-links > a.select{
+    background-color: #093bab;
+    color: #FFF;
+    border: 1px solid #093bab;
+}
+.recipe-data .rp-rows .rp-editor .posts-meta .post-term p.info {
+    font-size: 11px;
+    font-weight: 500;
+    color: #051483;
+    margin-top: 5px;
+}
+.recipe-data .rp-rows .rp-editor .posts-meta .post-term p.term-text {
+    font-size: 16px;
+    color: #213f9f;
+    background: #f5f1f1;
+    width: fit-content;
+    padding: 5px 20px;
+    position: relative;
+    margin: 0 0 2px 0;
+}
+.recipe-data .rp-rows .rp-editor .posts-meta .post-term p.term-text > a {
+    font-size: 14px;
+    position: absolute;
+    color: red;
+    top: 0;
+    right: 5px;
+    cursor: pointer;
+    font-weight: 600;
+}
